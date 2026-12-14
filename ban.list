@@ -3,7 +3,6 @@
 # 策略：全部 reject
 # ============================================================
 
-
 # ------------------------------------------------------------
 # HOST-KEYWORD · 通用关键词（3 条）
 # 只保留真正的"词根"型关键词，它们天然是子串语义
@@ -12,12 +11,10 @@ host-keyword, adservice
 host-keyword, adsdk
 host-keyword, adtrack
 
-
 # ------------------------------------------------------------
 # HOST-SUFFIX · 短剧平台（1 条，覆盖全部子域）
 # ------------------------------------------------------------
 host-suffix, redfruitdrama.com
-
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 字节跳动 / 穿山甲 / 今日头条
@@ -32,7 +29,6 @@ host-suffix, ad.bytedance.com
 host-suffix, pglstatp-toutiao.com
 host-suffix, pangolin-sdk-toutiao.com
 
-
 # ------------------------------------------------------------
 # HOST-SUFFIX · 腾讯系
 # ------------------------------------------------------------
@@ -42,21 +38,17 @@ host-suffix, tracking.qq.com
 host-suffix, bugly.qq.com
 host-suffix, adstats.tencentmusic.com
 
-
 # ------------------------------------------------------------
 # HOST-SUFFIX · 阿里 / 友盟
 # ------------------------------------------------------------
 host-suffix, umeng.com
 host-suffix, umtrack.com
 
-
 # ------------------------------------------------------------
 # HOST-SUFFIX · 百度
 # ------------------------------------------------------------
 host-suffix, adx.baidu.com
 host-suffix, mobads.baidu.com
-host-suffix, wn.pos.baidu.com
-
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 快手 / 番茄小说
@@ -67,14 +59,12 @@ host-suffix, ad.partner.gifshow.com
 host-suffix, api.e.kuaishou.com
 host-suffix, fqnovelpic.com
 
-
 # ------------------------------------------------------------
 # HOST-SUFFIX · 海外广告网络
- ------------------------------------------------------------
+# ------------------------------------------------------------
 host-suffix, app-measurement.com
 host-suffix, doubleclick.net
 host-suffix, googlesyndication.com
-
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 小说推广 / 借贷 / CDN 分发
@@ -86,10 +76,8 @@ host-suffix, jinrong.360.cn
 host-suffix, xjietiao.com
 host-suffix, v.smtcdns.com
 
-
 # --- 巨量引擎 / 穿山甲备用域 ---
 host-suffix, oceanengine.com
-host-suffix, ad.oceanengine.com
 host-suffix, pangolin-sdk-toutiao-b.com
 
 # --- 腾讯广点通 ---
