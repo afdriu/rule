@@ -104,3 +104,7 @@ host, tnc0-aliec2.zijieapi.com, reject
 host-suffix, tnc3-bjlgy.snssdk.com, reject
 host, is.snssdk.com, reject
 host-suffix, v3-reading-ad.qznovelvod.com, reject
+
+# 12306 开屏广告（2026-12-27 抓日志）
+host-suffix, ad.12306.cn, reject
+host-suffix, adn-plus.com.cn, reject
