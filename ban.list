@@ -90,3 +90,16 @@ host-suffix, ad-sign.byteimg.com
 host-suffix, daikuan.360.cn
 host-suffix, jinrong.360.cn
 host-suffix, xjietiao.com
+
+# ------------------------------------------------------------
+# 红果短剧实测广告域名（2026-12-27 抓日志）
+# ------------------------------------------------------------
+host-suffix, ecombdimg.com
+host, ads3-normal-lf.zijieapi.com
+host, ads5-normal-lf.zijieapi.com
+host-suffix, p3-ad-sign.byteimg.com
+host, dig.bdurl.net
+host, tnc0-alisc1.zijieapi.com
+host, tnc0-aliec2.zijieapi.com
+host-suffix, tnc3-bjlgy.snssdk.com
+host, is.snssdk.com
