@@ -7,100 +7,100 @@
 # ------------------------------------------------------------
 # HOST-KEYWORD · 通用关键词（3 条）
 # ------------------------------------------------------------
-host-keyword, adservice
-host-keyword, adsdk
-host-keyword, adtrack
+host-keyword, adservice, reject
+host-keyword, adsdk, reject
+host-keyword, adtrack, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 字节跳动 / 穿山甲 / 巨量引擎
 # ------------------------------------------------------------
-host-suffix, log.snssdk.com
-host-suffix, mon.snssdk.com
-host-suffix, vas-lf-x.snssdk.com
-host-suffix, track.toutiaoapi.com
-host-suffix, ad.toutiao.com
-host-suffix, ad.bytedance.com
-host-suffix, adx.bytedance.com
-host-suffix, csj.bytedance.com
-host-suffix, pglstatp-toutiao.com
-host-suffix, pangolin-sdk-toutiao.com
-host-suffix, pangolin-sdk-toutiao-b.com
-host-suffix, oceanengine.com
+host-suffix, log.snssdk.com, reject
+host-suffix, mon.snssdk.com, reject
+host-suffix, vas-lf-x.snssdk.com, reject
+host-suffix, track.toutiaoapi.com, reject
+host-suffix, ad.toutiao.com, reject
+host-suffix, ad.bytedance.com, reject
+host-suffix, adx.bytedance.com, reject
+host-suffix, csj.bytedance.com, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao-b.com, reject
+host-suffix, oceanengine.com, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 腾讯系 / 广点通
 # ------------------------------------------------------------
-host-suffix, ad.qq.com
-host-suffix, tracking.qq.com
-host-suffix, adstats.tencentmusic.com
-host-suffix, e.qq.com
-host-suffix, gdt.qq.com
-host-suffix, adsmind.gdtimg.com
+host-suffix, ad.qq.com, reject
+host-suffix, tracking.qq.com, reject
+host-suffix, adstats.tencentmusic.com, reject
+host-suffix, e.qq.com, reject
+host-suffix, gdt.qq.com, reject
+host-suffix, adsmind.gdtimg.com, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 阿里 / 友盟 / 阿里妈妈
 # ------------------------------------------------------------
-host-suffix, umeng.com
-host-suffix, umtrack.com
-host-suffix, tanx.com
-host-suffix, alimama.com
-host-suffix, mmstat.com
+host-suffix, umeng.com, reject
+host-suffix, umtrack.com, reject
+host-suffix, tanx.com, reject
+host-suffix, alimama.com, reject
+host-suffix, mmstat.com, reject
 # ⚠️ 含推送/APM，拦了可能影响 App 消息推送
-host-suffix, umeng.co
-host-suffix, umengcloud.com
+host-suffix, umeng.co, reject
+host-suffix, umengcloud.com, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 百度
 # ------------------------------------------------------------
-host-suffix, adx.baidu.com
-host-suffix, mobads.baidu.com
-host-suffix, cpro.baidu.com
-host-suffix, pos.baidu.com
+host-suffix, adx.baidu.com, reject
+host-suffix, mobads.baidu.com, reject
+host-suffix, cpro.baidu.com, reject
+host-suffix, pos.baidu.com, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 快手
 # ------------------------------------------------------------
-host-suffix, gdfp.kuaishou.com
-host-suffix, log-sdk.gifshow.com
-host-suffix, ad.partner.gifshow.com
-host-suffix, api.e.kuaishou.com
-host-suffix, ad.kuaishou.com
-host-suffix, adweb.kuaishou.com
+host-suffix, gdfp.kuaishou.com, reject
+host-suffix, log-sdk.gifshow.com, reject
+host-suffix, ad.partner.gifshow.com, reject
+host-suffix, api.e.kuaishou.com, reject
+host-suffix, ad.kuaishou.com, reject
+host-suffix, adweb.kuaishou.com, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 海外广告网络 / 聚合
 # ------------------------------------------------------------
-host-suffix, app-measurement.com
-host-suffix, doubleclick.net
-host-suffix, googlesyndication.com
-host-suffix, sigmob.com
-host-suffix, mintegral.com
-host-suffix, unityads.unity3d.com
-host-suffix, applovin.com
-host-suffix, ironsource.com
-host-suffix, vungle.com
-host-suffix, chartboost.com
-host-suffix, inmobi.com
+host-suffix, app-measurement.com, reject
+host-suffix, doubleclick.net, reject
+host-suffix, googlesyndication.com, reject
+host-suffix, sigmob.com, reject
+host-suffix, mintegral.com, reject
+host-suffix, unityads.unity3d.com, reject
+host-suffix, applovin.com, reject
+host-suffix, ironsource.com, reject
+host-suffix, vungle.com, reject
+host-suffix, chartboost.com, reject
+host-suffix, inmobi.com, reject
 
 # ------------------------------------------------------------
 # HOST-SUFFIX · 小说推广 / 借贷
 # ------------------------------------------------------------
-host-suffix, ad.qznovelvod.com
-host-suffix, ad-sign.byteimg.com
-host-suffix, daikuan.360.cn
-host-suffix, jinrong.360.cn
-host-suffix, xjietiao.com
+host-suffix, ad.qznovelvod.com, reject
+host-suffix, ad-sign.byteimg.com, reject
+host-suffix, daikuan.360.cn, reject
+host-suffix, jinrong.360.cn, reject
+host-suffix, xjietiao.com, reject
 
 # ------------------------------------------------------------
 # 红果短剧实测广告域名（2026-12-27 抓日志）
 # ------------------------------------------------------------
-host-suffix, ecombdimg.com
-host, ads3-normal-lf.zijieapi.com
-host, ads5-normal-lf.zijieapi.com
-host-suffix, p3-ad-sign.byteimg.com
-host, dig.bdurl.net
-host, tnc0-alisc1.zijieapi.com
-host, tnc0-aliec2.zijieapi.com
-host-suffix, tnc3-bjlgy.snssdk.com
-host, is.snssdk.com
-host-suffix, v3-reading-ad.qznovelvod.com
+host-suffix, ecombdimg.com, reject
+host, ads3-normal-lf.zijieapi.com, reject
+host, ads5-normal-lf.zijieapi.com, reject
+host-suffix, p3-ad-sign.byteimg.com, reject
+host, dig.bdurl.net, reject
+host, tnc0-alisc1.zijieapi.com, reject
+host, tnc0-aliec2.zijieapi.com, reject
+host-suffix, tnc3-bjlgy.snssdk.com, reject
+host, is.snssdk.com, reject
+host-suffix, v3-reading-ad.qznovelvod.com, reject
