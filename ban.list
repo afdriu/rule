@@ -124,3 +124,4 @@ host-suffix, p16-common-sign.tiktokcdn-us.com, reject
 host-suffix, roovza.skadsdk.appsflyersdk.com, reject
 host-suffix, adtrack.qianwen.com, reject
 host-suffix, log-hl.snssdk.com, reject
+host-suffix, rtlog5-applog-lf.fqnovel.com, reject
