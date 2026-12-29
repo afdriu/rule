@@ -108,3 +108,8 @@ host-suffix, v3-reading-ad.qznovelvod.com, reject
 # 12306 开屏广告（2026-12-27 抓日志）
 host-suffix, ad.12306.cn, reject
 host-suffix, adn-plus.com.cn, reject
+# TikTok 广告
+host-suffix, ads.tiktok.com, reject
+host-suffix, analytics.tiktok.com, reject
+host-suffix, log.tiktokv.com, reject
+host-suffix, mon.tiktokv.com, reject
