@@ -116,3 +116,6 @@ host-suffix, mon.tiktokv.com, reject
 host-suffix, appsflyersdk.com, reject
 host-suffix, zefrdata.com, reject
 host-suffix, mon-boot.tiktokv.com, reject
+host-suffix, app-analytics-services.com, reject
+host-suffix, log-dr16-normal-useast5.tiktokv.us, reject
+host-suffix, log-dr16-normal-useast8.tiktokv.us, reject
