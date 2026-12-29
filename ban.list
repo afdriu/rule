@@ -113,3 +113,6 @@ host-suffix, ads.tiktok.com, reject
 host-suffix, analytics.tiktok.com, reject
 host-suffix, log.tiktokv.com, reject
 host-suffix, mon.tiktokv.com, reject
+host-suffix, appsflyersdk.com, reject
+host-suffix, zefrdata.com, reject
+host-suffix, mon-boot.tiktokv.com, reject
