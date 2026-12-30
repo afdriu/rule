@@ -126,3 +126,4 @@ host-suffix, adtrack.qianwen.com, reject
 host-suffix, log-hl.snssdk.com, reject
 host-suffix, rtlog5-applog-lf.fqnovel.com, reject
 host-suffix, googleads.g.doubleclick-cn.net, reject
+host-suffix, optimus-ads.amap.com, reject
