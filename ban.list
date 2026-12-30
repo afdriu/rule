@@ -128,3 +128,4 @@ host-suffix, rtlog5-applog-lf.fqnovel.com, reject
 host-suffix, googleads.g.doubleclick-cn.net, reject
 host-suffix, optimus-ads.amap.com, reject
 host-suffix, rtlog3-applog-lf.fqnovel.com, reject
+host-suffix, log5-applog-lf.fqnovel.com, reject
