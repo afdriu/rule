@@ -134,3 +134,4 @@ host-suffix, log3-applog-lf.fqnovel.com, reject
 host-suffix, pubads.g.doubleclick-cn.net, reject
 host-suffix, www.google-analytics.com, reject
 host-suffix, bridgeads.massx.com, reject
+host-suffix, rtlog3-applog-hl.amemv.com, reject
