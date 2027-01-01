@@ -133,3 +133,4 @@ host-suffix, cell8021.sin.mobile.bid-fe.ads.aps.amazon-adsystem.com, reject
 host-suffix, log3-applog-lf.fqnovel.com, reject
 host-suffix, pubads.g.doubleclick-cn.net, reject
 host-suffix, www.google-analytics.com, reject
+host-suffix, bridgeads.massx.com, reject
